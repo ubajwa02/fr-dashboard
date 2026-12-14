@@ -1,6 +1,6 @@
 # Public manifest: Fundamentalist snapshot
 
-Read-only snapshot, generated 2026-12-14 01:06 UTC. Research, not advice.
+Read-only snapshot, generated 2026-12-14 07:23 UTC. Research, not advice.
 
 ## What is in this site
 
@@ -9,12 +9,12 @@ Read-only snapshot, generated 2026-12-14 01:06 UTC. Research, not advice.
 | `.nojekyll` | 1 | 0 KB |
 | `app.css` | 1 | 128 KB |
 | `app.js` | 1 | 292 KB |
-| `data/` | 29 | 4,525 KB |
+| `data/` | 29 | 4,528 KB |
 | `data/brief/` | 50 | 257 KB |
 | `data/prices/` | 50 | 1,678 KB |
 | `data/report/` | 52 | 861 KB |
 | `data/reportitem/` | 200 | 1,797 KB |
-| `data/stock/` | 50 | 1,914 KB |
+| `data/stock/` | 50 | 1,906 KB |
 | `data/ta/` | 13 | 3,280 KB |
 | `fonts/` | 6 | 207 KB |
 | `icons/` | 4 | 9 KB |
