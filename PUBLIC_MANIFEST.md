@@ -1,6 +1,6 @@
 # Public manifest: Fundamentalist snapshot
 
-Read-only snapshot, generated 2026-12-20 00:24 UTC. Research, not advice.
+Read-only snapshot, generated 2026-12-20 05:39 UTC. Research, not advice.
 
 ## What is in this site
 
@@ -14,7 +14,7 @@ Read-only snapshot, generated 2026-12-20 00:24 UTC. Research, not advice.
 | `data/prices/` | 50 | 1,679 KB |
 | `data/report/` | 60 | 1,014 KB |
 | `data/reportitem/` | 200 | 1,901 KB |
-| `data/stock/` | 50 | 1,933 KB |
+| `data/stock/` | 50 | 1,948 KB |
 | `data/ta/` | 13 | 3,283 KB |
 | `fonts/` | 6 | 207 KB |
 | `icons/` | 4 | 9 KB |
