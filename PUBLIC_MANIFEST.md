@@ -1,6 +1,6 @@
 # Public manifest: Fundamentalist snapshot
 
-Read-only snapshot, generated 2026-12-25 18:03 UTC. Research, not advice.
+Read-only snapshot, generated 2026-12-25 20:21 UTC. Research, not advice.
 
 ## What is in this site
 
