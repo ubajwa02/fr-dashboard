@@ -1,1 +1,1 @@
-{"late":false,"latest_close":"2026-12-24","expected_close":"2026-12-24","refresh_running_minutes":null,"text":""}
+{"late":true,"latest_close":"2026-12-23","expected_close":"2026-12-24","refresh_running_minutes":null,"text":"Prices are from the Dec 23 close, not Dec 24. The last refresh did not get the new close; the next scheduled refresh retries (00:30, 06:30, 12:30, 18:30)."}
