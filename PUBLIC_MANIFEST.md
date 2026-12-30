@@ -1,6 +1,6 @@
 # Public manifest: Fundamentalist snapshot
 
-Read-only snapshot, generated 2026-12-30 21:01 UTC. Research, not advice.
+Read-only snapshot, generated 2026-12-30 22:09 UTC. Research, not advice.
 
 ## What is in this site
 
@@ -9,20 +9,20 @@ Read-only snapshot, generated 2026-12-30 21:01 UTC. Research, not advice.
 | `.nojekyll` | 1 | 0 KB |
 | `app.css` | 1 | 128 KB |
 | `app.js` | 1 | 292 KB |
-| `data/` | 29 | 5,679 KB |
-| `data/brief/` | 50 | 253 KB |
+| `data/` | 29 | 5,839 KB |
+| `data/brief/` | 50 | 251 KB |
 | `data/prices/` | 50 | 1,682 KB |
 | `data/report/` | 60 | 1,013 KB |
-| `data/reportitem/` | 200 | 1,991 KB |
-| `data/stock/` | 50 | 1,873 KB |
-| `data/ta/` | 12 | 3,027 KB |
+| `data/reportitem/` | 200 | 2,007 KB |
+| `data/stock/` | 50 | 1,907 KB |
+| `data/ta/` | 13 | 3,284 KB |
 | `fonts/` | 6 | 207 KB |
 | `icons/` | 4 | 9 KB |
 | `index.html` | 1 | 5 KB |
 | `manifest.webmanifest` | 1 | 1 KB |
 | `phone.css` | 1 | 14 KB |
 | `phone.js` | 1 | 19 KB |
-| **Total** | **468** | **15.8 MB** |
+| **Total** | **469** | **16.3 MB** |
 
 - `index.html`, `app.js`, `app.css`: the dashboard page, in read-only mode.
 - `data/*.json`: My stocks, Earnings, Market, Opportunities, Oversold, Track record and the ticker list.
